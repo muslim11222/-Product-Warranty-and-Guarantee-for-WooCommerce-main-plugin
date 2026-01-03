@@ -1,0 +1,68 @@
+.wgpw-tooltip {
+    position: relative;
+    cursor: pointer;
+}
+ul{
+    margin: 5px 0 0 20px;
+}
+
+.wgpw-tooltip:hover::after,
+.wgpw-tooltip.active::after {
+    content: attr(data-tooltip);
+    position: absolute;
+
+    top: 100%;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: #333;
+    color: #fff !important;
+    padding: 5px 10px;
+    border-radius: 4px;
+    font-size: 14px;
+    white-space: normal;
+    max-width: 600px;
+    word-wrap: break-word;
+    z-index: 9999;
+    opacity: 1;
+    visibility: visible;
+    pointer-events: none;
+}
+
+
+.wgpw-tooltip:hover::before,
+.wgpw-tooltip.active::before {
+    content: '';
+    position: absolute;
+    top: 100%;
+    left: 50%;
+    transform: translateX(-50%);
+    border: 5px solid transparent;
+    border-bottom-color: #333;
+    z-index: 1000;
+    opacity: 1;
+    visibility: visible;
+}
+
+/* Warranty/Guarantee Badge Styles */
+.wgpw-badge {
+    display: inline-block;
+    background-color: #007cba;
+    color: white;
+    font-weight: 600;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 14px;
+    margin-top: 10px;
+}
+
+.wgpw-badge-text {
+    display: inline-block;
+}
+
+/* Warranty/Guarantee Display Styles */
+.wgpw-warranty {
+    margin-top: 15px;
+    padding: 10px;
+    border: 1px solid #ddd;
+    background: #f9f9f9;
+}

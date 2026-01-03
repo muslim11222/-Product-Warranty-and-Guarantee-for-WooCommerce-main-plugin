@@ -1,0 +1,357 @@
+.wgpw-warranty-wrapper {
+    margin-top: 20px;
+    background: #fff;
+    border: 1px solid #e1e1e1;
+    border-radius: 8px;
+    padding: 20px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.wgpw-warranty{
+    margin-bottom: 20px; border: 1px solid #ddd; padding: 10px;
+}
+
+.updated p {
+    color: #495057;
+}
+.wgpw-setting-item{
+    margin-top: 30px;
+}
+
+.wgpw-warranty-field label {
+    font-weight: 600;
+    color: #495057;
+    display: block;
+    margin-bottom: 8px;
+}
+
+.wgpw-warranty-field textarea {
+    width: 100%;
+    min-height: 100px;
+    padding: 12px;
+    border: 1px solid #ced4da;
+    border-radius: 4px;
+    font-size: 14px;
+    line-height: 1.5;
+    resize: vertical;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.wgpw-warranty-field textarea:focus {
+    outline: none;
+    border-color: #007cba;
+    box-shadow: 0 0 0 2px rgba(0,124,186,0.2);
+}
+
+
+.wgpw-warranty-field .description {
+    margin-top: 8px;
+    color: #6c757d;
+    font-style: italic;
+    font-size: 13px;
+}
+
+/* Admin Settings Page Styles */
+.wgpw-settings-wrap {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+.wgpw-header {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    padding: 30px;
+    border-radius: 8px;
+    margin-bottom: 30px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+}
+
+.wgpw-header h1 {
+    margin: 0 0 10px 0;
+    font-size: 28px;
+    font-weight: 600;
+}
+
+.wgpw-header .dashicons {
+    margin-right: 10px;
+    font-size: 32px;
+}
+
+.wgpw-description {
+    margin: 0;
+    opacity: 0.9;
+    font-size: 16px;
+}
+
+.wgpw-settings-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(500px, 1fr));
+    gap: 30px;
+    margin-bottom: 30px;
+}
+
+.wgpw-card {
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+    overflow: hidden;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.wgpw-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 20px rgba(0,0,0,0.12);
+}
+
+.wgpw-card-header {
+    background: #f8f9fa;
+    padding: 20px 25px;
+    border-bottom: 1px solid #e9ecef;
+}
+
+.wgpw-card-header h2 {
+    margin: 0;
+    font-size: 18px;
+    font-weight: 600;
+    color: #495057;
+}
+
+.wgpw-card-header .dashicons {
+    margin-right: 8px;
+    color: #6c757d;
+}
+
+.wgpw-card-body {
+    padding: 25px;
+}
+
+.wgpw-setting-item {
+    margin-bottom: 0;
+}
+
+.wgpw-setting-item h3 {
+    margin: 0 0 8px 0;
+    font-size: 16px;
+    font-weight: 600;
+    color: #495057;
+}
+
+.wgpw-header h1 {
+  font-size: 34px;
+  font-weight: 600;
+  color: #000000;
+  white-space: nowrap;
+  overflow: hidden;
+  border-right: 3px solid #495057; /* blinking cursor */
+  display: inline-block;
+  animation: typing 5s steps(40, end) infinite alternate, blink 0.7s step-end infinite;
+}
+
+@keyframes typing {
+  from {
+    width: 0;
+  }
+  to {
+    width: 35ch; /* লেখা দৈর্ঘ্য অনুযায়ী adjust করো */
+  }
+}
+
+@keyframes blink {
+  from,
+  to {
+    border-color: transparent;
+  }
+  50% {
+    border-color: #495057;
+  }
+}
+
+
+
+
+.wgpw-setting-description {
+    margin: 0 0 20px 0;
+    color: #6c757d;
+    font-size: 14px; 
+}
+
+
+.wgpw-radio-group {
+    display: flex;
+    gap: 20px;
+}
+
+.wgpw-radio-label {
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+    font-weight: 500;
+    color: #495057;
+    position: relative;
+}
+
+.wgpw-radio-label input[type="radio"] {
+    position: absolute;
+    opacity: 0;
+    cursor: pointer;
+}
+
+.wgpw-radio-checkmark {
+    height: 20px;
+    width: 20px;
+    background-color: #fff;
+    border: 2px solid #ced4da;
+    border-radius: 50%;
+    margin-right: 10px;
+    transition: all 0.2s ease;
+    position: relative;
+}
+
+.wgpw-radio-label input[type="radio"]:checked ~ .wgpw-radio-checkmark {
+    background-color: #007cba;
+    border-color: #007cba;
+}
+
+.wgpw-radio-checkmark:after {
+    content: "";
+    position: absolute;
+    display: none;
+    top: 6px;
+    left: 6px;
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: white;
+}
+
+.wgpw-radio-label input[type="radio"]:checked ~ .wgpw-radio-checkmark:after {
+    display: block;
+}
+
+.wgpw-form-table {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.wgpw-form-row {
+    display: flex;
+    gap: 20px;
+}
+
+.wgpw-form-group {
+    flex: 1;
+}
+
+.wgpw-form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: #495057;
+    font-size: 14px;
+}
+
+.wgpw-color-input-wrapper {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.wgpw-color-input-wrapper input[type="color"] {
+    width: 60px;
+    height: 40px;
+    border: 2px solid #ced4da;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: border-color 0.2s ease;
+}
+
+.wgpw-color-input-wrapper input[type="color"]:focus {
+    outline: none;
+    border-color: #007cba;
+    box-shadow: 0 0 0 2px rgba(0,124,186,0.2);
+}
+
+.wgpw-color-preview {
+    width: 30px;
+    height: 30px;
+    border-radius: 4px;
+    border: 2px solid #ced4da;
+}
+
+.wgpw-number-input-wrapper {
+    display: flex;
+    align-items: center;
+}
+
+.wgpw-number-input-wrapper input[type="number"] {
+    flex: 1;
+    padding: 8px 12px;
+    border: 2px solid #ced4da;
+    border-radius: 4px;
+    font-size: 14px;
+    transition: border-color 0.2s ease;
+}
+
+.wgpw-number-input-wrapper input[type="number"]:focus {
+    outline: none;
+    border-color: #007cba;
+    box-shadow: 0 0 0 2px rgba(0,124,186,0.2);
+}
+
+.wgpw-input-unit {
+    margin-left: 10px;
+    color: #6c757d;
+    font-weight: 500;
+}
+
+.wgpw-submit-section {
+    background: white;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.wgpw-save-button {
+    padding: 12px 24px;
+    font-size: 16px;
+    font-weight: 600;
+    border-radius: 6px;
+    transition: all 0.2s ease;
+}
+
+.wgpw-save-button:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px rgba(0,124,186,0.3);
+}
+
+.wgpw-spinner {
+    float: none;
+    margin-top: 0;
+}
+
+@media (max-width: 768px) {
+    .wgpw-settings-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .wgpw-form-row {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .wgpw-radio-group {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .wgpw-header {
+        padding: 20px;
+    }
+
+    .wgpw-header h1 {
+        font-size: 24px;
+    }
+}
